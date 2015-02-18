@@ -59,7 +59,8 @@ myModule.directive('directiveName', [function(){
 .controller('Contorller', ['$scope', '$filter', 'service', function($scope, $filter, service){
   this.getItems = function(){
     var items = service.getItems();
-    return $filter('limitTo')(items, 30);
+    items = $filter('limitTo')(items, 30);
+    return items;
   };
 }])
 .directive('name', [function(){
