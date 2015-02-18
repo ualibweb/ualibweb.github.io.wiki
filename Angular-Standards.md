@@ -44,6 +44,7 @@ myModule.directive('directiveName', [function(){
 
 ### Templates
 * Only perform Angular expressions in the template when there is no other choice. Handle data filtering or preparation in the directive link functions or controller.
+
 **DON'T**
 ```html
 <div ng-repeat="item in items | limitTo: 30"></div>
